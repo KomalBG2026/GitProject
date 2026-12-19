@@ -40,3 +40,11 @@ HTML, CSS, JavaScript and MySQL.
 
 To simplify student record management.
 
+Feature Branch Changes
+
+
+
+This project demonstrates Git branching and merging.
+
+Changes are committed using feature-branch.
+
