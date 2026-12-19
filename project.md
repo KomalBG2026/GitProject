@@ -48,3 +48,5 @@ This project demonstrates Git branching and merging.
 
 Changes are committed using feature-branch.
 
+New changes for GitHub Pull Request demonstration.
+
